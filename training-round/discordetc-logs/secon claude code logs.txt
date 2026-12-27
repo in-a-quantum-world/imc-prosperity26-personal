@@ -105,7 +105,7 @@ Summary:
    - **trader_mm_overfit_longbias identical to trader_mm_inventory_bias**: User presented both as different files but the code was identical — flagged this to the user
    - **P4 backtester push failed (403)**: origin points to kevin-fu1/imc-prosperity-4-backtester which is not the user's fork. Push was denied. Informed user they need to fork it themselves and update the remote URL
    - **Discord "Hold Up!" warning**: Discord's anti-scam warning appeared when user opened console. Advised network tab method instead (look for Authorization header in API requests) or use DiscordChatExporter GUI which has built-in token helper
-   - **Discord token posted publicly**: User shared their token `MTA0MzgyMTUzMTc0NDE4NjM4OA.GmRn1p.8iAm1If1TDEI3Lhr4VERqRnTQSpWjColEcSq_M` in chat. Warned them to reset it after use
+   - **Discord token posted publicly**: User shared their token `[REDACTED_DISCORD_TOKEN]` in chat. Warned them to reset it after use
    - **MC backtester commit was too large (405MB)**: Raw session CSVs included. Fixed by git rm --cached backtests/, updating .gitignore to only track summary files
 
 5. Problem Solving:
@@ -126,7 +126,7 @@ Summary:
    - "main thing is i dont think bots are allowed on the server, unless you are a mod or admin, and I am neither of those. is there a way I could export all server data and chat data, ideally in real time, and have this evaluated instead?"
    - "please do both. dont setup the analysis and sentiment analysis tool, just get a program running which is able to read discord exported data and identify different channels, different people sending messages and timestamps etc. thanks"
    - "can you do step 2 and 3 for me please. im in the process of creating the discord bot but I think I forgot my discord password so im currently resetting it"
-   - "I don't know how to plug it into the discordchatexporter. What I've done is I've found the relevant token: MTA0MzgyMTUzMTc0NDE4NjM4OA.GmRn1p.8iAm1If1TDEI3Lhr4VERqRnTQSpWjColEcSq_M. I have unzipped the files from the discord chat exporter zip and put them in the following directory: C:\tools\DiscordChatExporter. Can you run this for me please?"
+   - "I don't know how to plug it into the discordchatexporter. What I've done is I've found the relevant token: [REDACTED_DISCORD_TOKEN]. I have unzipped the files from the discord chat exporter zip and put them in the following directory: C:\tools\DiscordChatExporter. Can you run this for me please?"
    - "I think you don't need to download any channels other than general and algo-trading. stop there you are wasting too much time and too many credits"
    - "a bit random but I ran the monte carlo backtester along with other backtesters and I want to add this to my forked versions of the backtesters, so I can keep a track of all of my backtester results. Can you do this for me please?"
    - "now you will see a file trader_mm_p3_style.py - please run this in the monte carlo backtester and the imc prosperity4 backtester by kevin fu. Show me the outcomes of this and summarise so I know what to do next."
